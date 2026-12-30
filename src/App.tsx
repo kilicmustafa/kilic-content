@@ -6,7 +6,7 @@ export default function App() {
           <div className="logo">Kilic <span>Content</span></div>
           <nav>
             <a href="#services">Leistungen</a>
-            <a href="#contact" className="btn">Projekt anfragen</a>
+            <a href="#contact" className="btn btn-sm">Projekt anfragen</a>
           </nav>
         </div>
       </header>
@@ -14,7 +14,7 @@ export default function App() {
       <section className="hero">
         <div className="container">
           <div className="hero-badge">Foto & Video Production</div>
-          <h1>Visuals that tell your story.</h1>
+          <h1>Visuals that<br />tell your story.</h1>
           <p>Professionelle Foto- und Videoaufnahmen, Schnitt und Content-Verwaltung für Marken, die gesehen werden wollen.</p>
           <div className="hero-actions">
             <a href="#contact" className="btn btn-primary">Projekt anfragen</a>
@@ -25,24 +25,42 @@ export default function App() {
 
       <section id="services" className="services">
         <div className="container">
-          <h2>Leistungen</h2>
+          <span className="section-label">Leistungen</span>
+          <h2>Was wir produzieren</h2>
           <div className="grid">
             <div className="card">
-              <h3>Professional Photography</h3>
+              <div className="card-icon">■</div>
+              <h3>Photography</h3>
               <p>Marken-, Produkt- und Lifestyle-Fotografie für Web und Social Media.</p>
             </div>
             <div className="card">
+              <div className="card-icon">▶</div>
               <h3>Video Production</h3>
               <p>Dreharbeiten, Reels, Unternehmensvideos und Social Clips.</p>
             </div>
             <div className="card">
-              <h3>Editing & Post-Production</h3>
+              <div className="card-icon">✂</div>
+              <h3>Editing</h3>
               <p>Schnitt, Color Grading und plattformoptimierte Ausgabe.</p>
             </div>
             <div className="card">
+              <div className="card-icon">☰</div>
               <h3>Content Management</h3>
-              <p>Planung, Redaktionskalender und laufende Betreuung Ihrer Kanäle.</p>
+              <p>Planung, Redaktionskalender und laufende Betreuung.</p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="showcase">
+        <div className="container">
+          <span className="section-label">Portfolio</span>
+          <h2>Ausgewählte Arbeiten</h2>
+          <div className="showcase-grid">
+            <div className="showcase-item large"><div className="placeholder">Foto 01</div></div>
+            <div className="showcase-item"><div className="placeholder">Video 01</div></div>
+            <div className="showcase-item"><div className="placeholder">Foto 02</div></div>
+            <div className="showcase-item"><div className="placeholder">Video 02</div></div>
           </div>
         </div>
       </section>
